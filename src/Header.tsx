@@ -2,7 +2,7 @@ function Header() {
 
     return (
       <>
-      <h1>Header Component</h1>
+      <center><h1>MARK AARON ALYSTER P. PESIMO</h1></center>
       </>
     )
   }
